@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #3a2315;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    background-color: #3a2315;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: relative;
+    z-index: 10;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    height: 55px;
+    width: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    line-height: 1.1;
+    color: #f5ebd9;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #f5ebd9;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 8px 22px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+/* Pestaña activa (Inicio) */
+.nav-links a.active,
+.nav-links a:hover {
+    background-color: #e5be90;
+    color: #2b180d;
+    font-weight: 600;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 1.3rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-icons a:hover {
+    color: #e5be90;
+    transform: scale(1.1);
+}
+
+/* --- SECCIÓN HERO --- */
+.hero-section {
+    position: relative;
+    height: calc(100vh - 85px);
+    min-height: 550px;
+    /* Usa ambiente.png de tu carpeta img como fondo principal */
+    background-image: url('../img/ambiente.png');
+    background-size: cover;
+    background-position: center right;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    transition: background-image 0.5s ease-in-out;
+}
+
+/* Degradado oscuro a la izquierda para que el texto blanco resalte */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(43, 24, 13, 0.85) 0%, rgba(43, 24, 13, 0.4) 50%, rgba(0, 0, 0, 0) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 550px;
+    margin-bottom: 40px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    line-height: 1.05;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.5rem;
+    line-height: 1.4;
+    color: #f5ebd9;
+    margin-bottom: 30px;
+}
+
+.btn-catalogo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #e5be90;
+    color: #2b180d;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 14px 28px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-catalogo:hover {
+    background-color: #f0cfa6;
+    transform: translateY(-2px);
+}
+
+/* --- CURVA INFERIOR Y PUNTOS --- */
+.hero-wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 110px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.hero-wave svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 3;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: #ffffff;
+}
