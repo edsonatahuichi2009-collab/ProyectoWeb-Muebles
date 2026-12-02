@@ -4,19 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muebles Elegance - Inicio</title>
-    <!-- Enlace a tu carpeta CSS -->
     <link rel="stylesheet" href="../css/inicio.css">
-    <!-- Fuentes de Google similares al diseño -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-    <!-- Iconos de FontAwesome para WhatsApp, Instagram y Facebook -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-    <!-- ENCABEZADO / BARRA DE NAVEGACIÓN -->
     <header class="navbar">
         <div class="logo-container">
-            <!-- Usando la imagen de logo de tu carpeta img -->
             <img src="../img/Logo_principal.png" alt="Logo Muebles Elegance" class="logo-img">
             <div class="logo-text">
                 <span>Muebles</span>
@@ -24,7 +19,6 @@
             </div>
         </div>
 
-        <!-- PESTAÑAS CONECTADAS -->
         <nav class="nav-links">
             <a href="Inicio.html" class="active">Inicio</a>
             <a href="catalogo.html">Catálogo</a>
@@ -32,46 +26,38 @@
             <a href="contacto.html">Contáctanos</a>
         </nav>
 
-        <!-- REDES SOCIALES -->
         <div class="social-icons">
-            <a href="https://wa.me/59100000000" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://wa.me/59171234567" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/TU_USUARIO/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/TU_PAGINA" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
         </div>
     </header>
 
-    <!-- SECCIÓN PRINCIPAL (HERO) -->
     <main class="hero-section">
         <div class="hero-overlay"></div>
-        
+
         <div class="hero-content">
             <h1>Muebles<br>Elegance</h1>
             <p>Transformamos tus espacios,<br>creamos tu comodidad</p>
-            <!-- Botón conectado al catálogo -->
-            <a href="catalogo.html" class="btn-catalogo">
-                Ver Catálogo <span>&rarr;</span>
-            </a>
         </div>
 
-        <!-- CURVA INFERIOR DECORATIVA -->
         <div class="hero-wave">
             <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-                <!-- Capa beige -->
                 <path d="M0,40 C360,130 720,-20 1440,80 L1440,120 L0,120 Z" fill="#e5be90"></path>
-                <!-- Capa marrón oscuro -->
-                <path d="M0,70 C400,140 800,10 1440,100 L1440,120 L0,120 Z" fill="#3a2315"></path>
+                <path d="M0,70 C400,140 800,10 1440,100 L1440,120 L0,120 Z" fill="#351A0E"></path>
             </svg>
-        </div>
-
-        <!-- INDICADORES DE CARRUSEL (PUNTOS) -->
-        <div class="carousel-dots">
-            <span class="dot active" onclick="cambiarFondo(0)"></span>
-            <span class="dot" onclick="cambiarFondo(1)"></span>
-            <span class="dot" onclick="cambiarFondo(2)"></span>
         </div>
     </main>
 
-    <!-- Enlace a tu carpeta JS -->
+    <footer>
+        <div class="footer-logo">
+            <img src="../img/Logo_principal.png" alt="Logo Muebles Elegance" class="footer-imagen">
+            <strong>Muebles Elegance</strong>
+        </div>
+        <p>Transformamos tus espacios,<br>creamos tu comodidad.</p>
+        <span>© 2026 Muebles Elegance.<br>Todos los derechos reservados.</span>
+    </footer>
+
     <script src="../js/main.js"></script>
 </body>
 </html>
