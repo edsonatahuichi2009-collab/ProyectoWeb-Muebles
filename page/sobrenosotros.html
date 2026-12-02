@@ -17,39 +17,47 @@
             <span class="logo-text">Muebles<br>Elegance</span>
         </a>
 
-        <nav class="nav-links">
-            <a href="../index.html">Inicio</a>
-            <a href="catalogo.html">Catálogo</a>
-            <a href="sobrenosotros.html" class="active">Sobre Nosotros</a>
-            <a href="contacto.html">Contáctanos</a>
-        </nav>
+        <div class="nav-right">
+            <nav class="nav-links">
+                <a href="../index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="sobrenosotros.html" class="active">Sobre Nosotros</a>
+                <a href="contacto.html">Contáctanos</a>
+            </nav>
 
-        <div class="social-icons">
-            <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <div class="social-icons">
+                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            </div>
         </div>
     </header>
 
     <!-- CONTENIDO PRINCIPAL -->
     <main class="main-container">
-        <!-- Curva decorativa beige superior izquierda -->
-        <svg class="wave-top" viewBox="0 0 1440 300" preserveAspectRatio="none">
-            <path fill="#e7d1b8" d="M0,0 L1440,0 L1440,60 C1050,0 750,120 420,90 C150,65 40,145 0,240 Z"></path>
-        </svg>
+        <!-- Curvas suaves en las esquinas -->
+        <div class="borde-superior-izq"></div>
+        <div class="borde-inferior-der"></div>
 
-        <div class="content-wrapper">
-            <!-- COLUMNA IZQUIERDA (TEXTOS GRANDES COMO EN LA IMAGEN 1) -->
-            <div class="left-side">
-                <div class="title-block">
-                    <i class="fa-solid fa-users people-icon"></i>
-                    <div class="heading-lines">
-                        <span class="line"></span>
-                        <h1>Sobre Nosotros</h1>
-                        <span class="line"></span>
+        <!-- ENCABEZADO CON RECUADRO MARRÓN E ÍCONO CIRCULAR -->
+        <div class="section-header">
+            <div class="heading-lines">
+                <span class="line"></span>
+                <div class="title-badge-box">
+                    <div class="top-circle-icon">
+                        <i class="fa-solid fa-users"></i>
                     </div>
+                    <h1>Sobre Nosotros</h1>
                 </div>
+                <span class="line"></span>
+            </div>
+            <p class="subtitle">Diseño, calidad y calidez para cada rincón de tu hogar</p>
+        </div>
 
+        <!-- DOS COLUMNAS -->
+        <div class="content-wrapper">
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="left-side">
                 <p class="paragraph">
                     En <strong>Muebles Elegance</strong> creemos que un hogar bien decorado hace la vida más especial.
                 </p>
@@ -57,47 +65,52 @@
                     Ofrecemos muebles de alta calidad, diseño moderno y precios accesibles, para que disfrutes de espacios únicos y llenos de estilo.
                 </p>
 
-                <!-- CÁPSULA BEIGE CON LOS 3 ICONOS -->
+                <!-- CÁPSULA DE BENEFICIOS -->
                 <div class="benefits-pill">
                     <div class="benefit">
                         <i class="fa-regular fa-gem"></i>
-                        <span>Alta<br>Calidad</span>
+                        <span>Alta Calidad</span>
                     </div>
 
                     <div class="benefit">
                         <i class="fa-solid fa-truck"></i>
-                        <span>Envíos a<br>todo el país</span>
+                        <span>Envíos a todo el<br>país</span>
                     </div>
 
                     <div class="benefit">
                         <svg class="shield-svg" viewBox="0 0 24 24" width="38" height="38">
-                            <path fill="#2b180d" d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/>
-                            <path fill="#ebd5bd" d="M10.5 15.5l-3.2-3.2 1.4-1.4 1.8 1.8 4.8-4.8 1.4 1.4-6.2 6.2z"/>
+                            <path fill="#3b2213" d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/>
+                            <path fill="#f2d5b5" d="M10.5 15.5l-3.2-3.2 1.4-1.4 1.8 1.8 4.8-4.8 1.4 1.4-6.2 6.2z"/>
                         </svg>
                         <span>Compra<br>Segura</span>
                     </div>
                 </div>
             </div>
 
-            <!-- COLUMNA DERECHA: FOTO DEL COMEDOR SIN MARCOS RAROS -->
+            <!-- COLUMNA DERECHA: IMAGEN DEL COMEDOR -->
             <div class="right-side">
-                <div class="photo-shape">
+                <div class="image-card">
                     <img src="../img/comedor.png" alt="Comedor Muebles Elegance">
                 </div>
             </div>
         </div>
-
-        <!-- ONDA INFERIOR MARRÓN CON FRASE -->
-        <footer class="wave-footer">
-            <svg class="footer-svg" viewBox="0 0 1440 150" preserveAspectRatio="none">
-                <path fill="#d8b28a" d="M0,65 C420,105 920,115 1440,5 L1440,150 L0,150 Z"></path>
-                <path fill="#3b2213" d="M0,78 C420,118 920,128 1440,20 L1440,150 L0,150 Z"></path>
-            </svg>
-            <div class="quote-box">
-                <p>“Tu hogar, nuestro compromiso”</p>
-            </div>
-        </footer>
     </main>
+
+    <!-- FOOTER RECTO DE 3 COLUMNAS -->
+    <footer class="footer">
+        <div class="footer-left">
+            <img src="../img/Logo_principal.png" alt="Logo Muebles Elegance" class="footer-logo">
+            <span>Muebles<br>Elegance</span>
+        </div>
+
+        <div class="footer-center">
+            <p>Transformamos tus espacios,<br>creamos tu comodidad.</p>
+        </div>
+
+        <div class="footer-right">
+            <p>© 2026 Muebles Elegance.<br>Todos los derechos reservados.</p>
+        </div>
+    </footer>
 
 </body>
 </html>

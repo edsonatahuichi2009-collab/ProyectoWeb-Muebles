@@ -6,36 +6,33 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background-color: #f8f1e9;
+    background-color: #fbf3eb;
     color: #2b180d;
-    height: 100vh;
-    min-height: 650px;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
-    overflow: hidden;
 }
 
-/* --- BARRA DE NAVEGACIÓN --- */
+/* --- NAVBAR ALINEADO A LA DERECHA --- */
 .navbar {
-    background-color: #3a2113;
-    padding: 12px 5%;
+    background-color: #3b2213;
+    padding: 14px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     position: relative;
     z-index: 20;
-    flex-shrink: 0;
 }
 
 .logo-container {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
     text-decoration: none;
 }
 
 .logo-img {
-    height: 46px;
+    height: 48px;
     width: auto;
 }
 
@@ -43,20 +40,29 @@ body {
     font-family: 'Playfair Display', serif;
     color: #f8f1e9;
     font-size: 1.4rem;
+    font-weight: 700;
     line-height: 1.05;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 28px;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 32px;
+    gap: 24px;
 }
 
 .nav-links a {
+    font-family: 'Playfair Display', serif;
     color: #f8f1e9;
     text-decoration: none;
-    font-size: 1rem;
-    padding: 8px 24px;
+    font-size: 0.98rem;
+    font-weight: 700;
+    padding: 10px 24px;
     border-radius: 30px;
     transition: 0.25s;
 }
@@ -68,254 +74,288 @@ body {
 .nav-links a.active {
     background-color: #e3be96;
     color: #2b180d;
-    font-weight: 600;
 }
 
 .social-icons {
     display: flex;
-    gap: 14px;
+    align-items: center;
+    gap: 16px;
 }
 
 .social-icons a {
     color: #f8f1e9;
-    font-size: 1.3rem;
+    font-size: 1.35rem;
     transition: 0.25s;
+    display: flex;
+    align-items: center;
 }
 
 .social-icons a:hover {
     color: #e3be96;
 }
 
-/* --- SECCIÓN CENTRAL --- */
+/* --- CONTENEDOR CENTRAL --- */
 .main-container {
     flex: 1;
     position: relative;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
+    padding: 45px 6% 50px;
+    overflow: hidden;
 }
 
-.wave-top {
+/* BORDES CURVOS DE ESQUINA */
+.borde-superior-izq {
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 240px;
+    top: -45px;
+    left: -45px;
+    width: 240px;
+    height: 190px;
+    background-color: #d9ac82;
+    border-bottom-right-radius: 200px;
     z-index: 1;
     pointer-events: none;
 }
 
-.content-wrapper {
-    width: 100%;
-    flex: 1;
-    padding: 15px 0 0 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 35px;
+.borde-inferior-der {
+    position: absolute;
+    bottom: -55px;
+    right: -35px;
+    width: 340px;
+    height: 155px;
+    background-color: #c69666;
+    border-top-left-radius: 220px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* --- ENCABEZADO CON RECUADRO MARRÓN E ÍCONO CIRCULAR --- */
+.section-header {
+    text-align: center;
+    margin-bottom: 42px;
+    margin-top: 15px;
     position: relative;
     z-index: 5;
-}
-
-/* --- COLUMNA IZQUIERDA (TEXTOS GRANDES) --- */
-.left-side {
-    flex: 0 0 48%;
-    max-width: 640px;
-}
-
-.title-block {
-    text-align: center;
-    margin-bottom: 18px;
-}
-
-.people-icon {
-    font-size: 2.6rem;
-    color: #2b180d;
-    margin-bottom: 2px;
 }
 
 .heading-lines {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
-}
-
-.heading-lines h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 3.35rem;
-    font-weight: 800;
-    color: #2b180d;
-    white-space: nowrap;
+    gap: 24px;
 }
 
 .heading-lines .line {
-    height: 2px;
-    width: 75px;
-    background-color: #5c4330;
+    height: 2.5px;
+    width: 140px;
+    background-color: #4a2c18;
+}
+
+.title-badge-box {
+    position: relative;
+    background-color: #6b442a;
+    padding: 26px 42px 14px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.top-circle-icon {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 56px;
+    height: 56px;
+    background-color: #d9ac82;
+    border: 4px solid #6b442a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3b2213;
+    font-size: 1.45rem;
+}
+
+.section-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.1;
+}
+
+.subtitle {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #2b180d;
+    margin-top: 12px;
+}
+
+/* --- DOS COLUMNAS AMPLIAS --- */
+.content-wrapper {
+    max-width: 1360px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    position: relative;
+    z-index: 5;
+}
+
+.left-side {
+    flex: 1.05;
 }
 
 .paragraph {
-    font-size: 1.32rem;
-    line-height: 1.48;
+    font-size: 1.25rem;
+    line-height: 1.65;
     color: #2b180d;
-    margin-bottom: 18px;
+    margin-bottom: 22px;
 }
 
-.paragraph strong {
-    font-weight: 700;
-}
-
-/* --- CÁPSULA DE BENEFICIOS --- */
+/* CÁPSULA DE BENEFICIOS CON ÍCONOS CENTRADOS ARRIBA */
 .benefits-pill {
-    background-color: #ebd5bd;
-    border-radius: 24px;
-    padding: 20px 32px;
-    margin-top: 24px;
+    background-color: #f2d5b5;
+    border-radius: 45px;
+    padding: 24px 36px;
+    margin-top: 28px;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 18px;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 20px;
+    box-shadow: 0 10px 26px rgba(59, 34, 19, 0.08);
 }
 
 .benefit {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 14px;
+    text-align: center;
+    gap: 10px;
 }
 
 .benefit i {
     font-size: 2.2rem;
-    color: #2b180d;
+    color: #3b2213;
 }
 
 .shield-svg {
-    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
 }
 
 .benefit span {
-    font-size: 1.05rem;
+    font-size: 1.02rem;
     font-weight: 600;
-    line-height: 1.2;
+    line-height: 1.25;
     color: #2b180d;
 }
 
-/* --- COLUMNA DERECHA (FOTO INTEGRADA SIN SOMBRA FEA) --- */
+/* --- TARJETA DE IMAGEN DERECHA --- */
 .right-side {
     flex: 1;
     display: flex;
     justify-content: flex-end;
-    align-items: center;
-    height: 100%;
 }
 
-.photo-shape {
+.image-card {
     width: 100%;
-    height: 450px;
-    border-top-left-radius: 220px;
-    border-bottom-left-radius: 40px;
-    overflow: hidden;
-    background-color: #f8f1e9;
-}
-
-.photo-shape img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    mix-blend-mode: multiply; /* Fusiona cualquier borde blanco de comedor.png con el fondo crema */
-}
-
-/* --- FOOTER ONDULADO SIEMPRE VISIBLE --- */
-.wave-footer {
-    position: relative;
-    width: 100%;
-    height: 82px;
-    z-index: 8;
-    flex-shrink: 0;
-    margin-top: -30px;
-}
-
-.footer-svg {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    display: block;
-}
-
-.quote-box {
-    position: relative;
-    z-index: 10;
-    height: 100%;
+    max-width: 620px;
+    background-color: #f2d5b5;
+    padding: 22px;
+    border-radius: 26px;
+    box-shadow: 0 12px 32px rgba(59, 34, 19, 0.12);
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     justify-content: center;
-    padding-bottom: 12px;
 }
 
-.quote-box p {
+.image-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+    mix-blend-mode: multiply;
+}
+
+/* --- FOOTER RECTO DE 3 COLUMNAS --- */
+.footer {
+    background-color: #3b2213;
+    color: #f8f1e9;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 20;
+    gap: 20px;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-logo {
+    height: 40px;
+    width: auto;
+}
+
+.footer-left span {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.footer-center p {
     font-family: 'Playfair Display', serif;
     font-style: italic;
-    font-size: 1.85rem;
+    font-size: 0.98rem;
+    color: #e3be96;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.footer-right p {
+    font-size: 0.85rem;
     color: #f8f1e9;
-    letter-spacing: 0.5px;
+    text-align: right;
+    line-height: 1.3;
 }
 
 /* --- RESPONSIVO --- */
-@media (max-width: 1024px) {
-    body {
-        height: auto;
-        overflow-y: auto;
-    }
-
-    .navbar {
+@media (max-width: 960px) {
+    .navbar, .footer, .nav-right {
         flex-direction: column;
-        gap: 12px;
+        text-align: center;
+        gap: 14px;
     }
 
     .nav-links {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 8px;
+    }
+
+    .heading-lines .line {
+        width: 50px;
     }
 
     .content-wrapper {
         flex-direction: column;
-        padding: 30px 6%;
-        text-align: center;
-    }
-
-    .left-side {
-        flex: none;
-        width: 100%;
-    }
-
-    .heading-lines h1 {
-        font-size: 2.5rem;
-    }
-
-    .paragraph {
-        font-size: 1.1rem;
     }
 
     .benefits-pill {
         flex-direction: column;
-        gap: 18px;
+        align-items: center;
     }
 
-    .right-side {
-        width: 100%;
-    }
-
-    .photo-shape {
-        height: 300px;
-        border-radius: 30px;
-    }
-
-    .wave-footer {
-        margin-top: 20px;
+    .footer-right p {
+        text-align: center;
     }
 }
