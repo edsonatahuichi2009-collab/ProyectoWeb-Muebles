@@ -5,44 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muebles Elegance - Inicio</title>
     <link rel="stylesheet" href="css/inicio.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-    <header class="encabezado">
-        <div class="logo">
+    <header class="navbar">
+        <div class="logo-container">
             <img src="img/Logo_principal.png" alt="Logo Muebles Elegance" class="logo-img">
-            <div class="logo-texto">
-                <h2>Muebles</h2>
-                <h2>Elegance</h2>
+            <div class="logo-text">
+                <span>Muebles</span>
+                <span>Elegance</span>
             </div>
         </div>
 
-        <nav class="menu">
-            <a href="/" class="activo">Inicio</a>
-            <a href="/catalogo">Catálogo</a>
-            <a href="/sobrenosotros">Sobre Nosotros</a>
-            <a href="/contacto">Contáctanos</a>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Inicio</a>
+            <a href="page/catalogo.html">Catálogo</a>
+            <a href="page/sobrenosotros.html">Sobre Nosotros</a>
+            <a href="page/contacto.html">Contáctanos</a>
         </nav>
 
-        <div class="redes-sociales">
+        <div class="social-icons">
             <a href="https://wa.me/59171234567" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
             <a href="https://www.instagram.com/TU_USUARIO/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="https://www.facebook.com/TU_PAGINA" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
         </div>
     </header>
 
-    <main style="background:#FFF1E2; padding:30px 5%; text-align:center;">
-        <h1 style="font-family:'Playfair Display',serif; font-size:48px; color:#351A0E; line-height:1.1;">Transformamos tus espacios,<br>creamos tu comodidad.</h1>
-        <p style="font-family:'Poppins',sans-serif; font-size:20px; color:#351A0E; margin:18px 0 28px;">Descubre muebles elegantes, cómodos y hechos para tu hogar.</p>
+    <main class="hero-section">
+        <div class="hero-overlay"></div>
 
-        <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-bottom:30px;">
-            <a href="/catalogo" style="background:#351A0E; color:#fff; text-decoration:none; padding:14px 28px; border-radius:30px; font-weight:bold;">Ver Catálogo</a>
-            <a href="/contacto" style="background:#E9B879; color:#351A0E; text-decoration:none; padding:14px 28px; border-radius:30px; font-weight:bold;">Contáctanos</a>
+        <div class="hero-content">
+            <h1>Muebles<br>Elegance</h1>
+            <p>Transformamos tus espacios,<br>creamos tu comodidad</p>
         </div>
 
-        <img src="img/ambiente.png" alt="Ambiente Muebles Elegance" style="width:100%; max-width:1100px; height:auto; border-radius:25px; display:block; margin:0 auto;">
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,40 C360,130 720,-20 1440,80 L1440,120 L0,120 Z" fill="#e5be90"></path>
+                <path d="M0,70 C400,140 800,10 1440,100 L1440,120 L0,120 Z" fill="#351A0E"></path>
+            </svg>
+        </div>
     </main>
 
     <footer>
@@ -54,6 +58,6 @@
         <span>© 2026 Muebles Elegance.<br>Todos los derechos reservados.</span>
     </footer>
 
-<script src="js/main.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
