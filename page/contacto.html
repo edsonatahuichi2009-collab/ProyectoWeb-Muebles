@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contáctanos | Muebles Elegance</title>
+    <title>Contáctanos - Muebles Elegance</title>
     <link rel="stylesheet" href="../css/contacto.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -20,10 +20,10 @@
         </div>
 
         <nav class="menu-principal">
-            <a href="../index.html">Inicio</a>
-            <a href="catalogo.html">Catálogo</a>
-            <a href="sobrenosotros.html">Sobre Nosotros</a>
-            <a href="contacto.html" class="activo">Contáctanos</a>
+            <a href="/">Inicio</a>
+            <a href="/catalogo">Catálogo</a>
+            <a href="/sobrenosotros">Sobre Nosotros</a>
+            <a href="/contacto" class="activo">Contáctanos</a>
         </nav>
 
         <div class="redes-menu">
@@ -34,45 +34,52 @@
     </header>
 
     <main class="contacto">
-        <section class="titulo">
+        <div class="titulo">
             <span></span>
             <i class="fa-solid fa-envelope"></i>
             <h1>Contáctanos</h1>
-            <span></span>
             <p>Estamos aquí para ayudarte</p>
-        </section>
+            <span></span>
+        </div>
 
-        <section class="contenido">
+        <div class="contenido">
             <div class="informacion">
                 <div class="espacio-imagen">
-                    <img src="../img/Planta_contacto_sin_fondo.png" alt="Planta decorativa">
-                </div>
-
-                <div class="dato">
-                    <i class="fa-solid fa-phone"></i>
-                    <p><a href="tel:+59171234567">+591 71234567</a></p>
-                </div>
-
-                <div class="dato">
-                    <i class="fa-solid fa-envelope"></i>
-                    <p><a href="mailto:muebles.elegance@gmail.com">muebles.elegance@gmail.com</a></p>
+                    <img src="../img/Imagen_contacto.png" alt="Imagen contacto">
                 </div>
 
                 <div class="dato">
                     <i class="fa-solid fa-location-dot"></i>
-                    <p><a href="https://www.google.com/maps/search/?api=1&query=Av.+Principal+123+Cochabamba+Bolivia" target="_blank" rel="noopener noreferrer">Av. Principal #123,<br>Cochabamba, Bolivia</a></p>
+                    <p>Av. Principal #123<br>Sacaba, Cochabamba - Bolivia</p>
+                </div>
+
+                <div class="dato">
+                    <i class="fa-solid fa-phone"></i>
+                    <p><a href="tel:+59171234567">+591 71234567</a><br><a href="tel:+59144444444">+591 44444444</a></p>
+                </div>
+
+                <div class="dato">
+                    <i class="fa-solid fa-envelope"></i>
+                    <p><a href="mailto:info@muebleselegance.com">info@muebleselegance.com</a></p>
+                </div>
+
+                <div class="redes">
+                    <a href="https://wa.me/59171234567" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/TU_USUARIO/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/TU_PAGINA" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
                 </div>
             </div>
 
             <div class="formulario">
-                <form id="formulario-contacto">
-                    <input type="text" id="nombre" placeholder="Nombre" name="nombre" required>
-                    <input type="email" id="correo" placeholder="Correo Electrónico" name="correo" required>
-                    <textarea id="mensaje" placeholder="Mensaje" name="mensaje" required></textarea>
-                    <button type="submit"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+                <form action="#" method="post">
+                    <input type="text" name="nombre" placeholder="Tu nombre" required>
+                    <input type="email" name="correo" placeholder="Tu correo" required>
+                    <input type="tel" name="telefono" placeholder="Tu teléfono">
+                    <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+                    <button type="submit">Enviar Mensaje</button>
                 </form>
             </div>
-        </section>
+        </div>
     </main>
 
     <footer>
@@ -84,19 +91,6 @@
         <span>© 2026 Muebles Elegance.<br>Todos los derechos reservados.</span>
     </footer>
 
-    <script>
-        document.getElementById("formulario-contacto").addEventListener("submit", function(event) {
-            event.preventDefault();
-            const nombre = document.getElementById("nombre").value.trim();
-            const correo = document.getElementById("correo").value.trim();
-            const mensaje = document.getElementById("mensaje").value.trim();
-            const destinatario = "muebles.elegance@gmail.com";
-            const asunto = "Nuevo mensaje desde Muebles Elegance";
-            const contenido = "Nombre: " + nombre + "\n" + "Correo: " + correo + "\n\n" + "Mensaje:\n" + mensaje;
-            const enlace = "mailto:" + destinatario + "?subject=" + encodeURIComponent(asunto) + "&body=" + encodeURIComponent(contenido);
-            window.location.href = enlace;
-        });
-    </script>
-
+<script src="../js/main.js"></script>
 </body>
 </html>
