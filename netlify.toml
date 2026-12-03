@@ -1,3 +1,23 @@
 [build]
   publish = "."
   command = ""
+
+[[redirects]]
+  from = "/catalogo"
+  to = "/page/catalogo.html"
+  status = 200
+
+[[redirects]]
+  from = "/contacto"
+  to = "/page/contacto.html"
+  status = 200
+
+[[redirects]]
+  from = "/sobrenosotros"
+  to = "/page/sobrenosotros.html"
+  status = 200
+
+[[redirects]]
+  from = "/inicio"
+  to = "/index.html"
+  status = 200
